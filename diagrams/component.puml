@@ -1,0 +1,19 @@
+@startuml
+package "Frontend" {
+  [Next.js App]
+}
+package "Backend" {
+  [Laravel API]
+  [Notification Service]
+}
+package "Persistence" {
+  [MySQL]
+  [File Storage (S3)]
+}
+
+[Next.js App] --> [Laravel API]
+[Laravel API] --> [MySQL]
+[Laravel API] --> [File Storage (S3)]
+[Laravel API] ..> [Notification Service]
+
+@enduml

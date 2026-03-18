@@ -1,0 +1,22 @@
+@startuml
+actor Student
+participant "SIMS API" as API
+participant "University Supervisor" as Supervisor
+participant "Company Mentor" as Mentor
+
+Student -> API: POST /api/auth/login
+API --> Student: 200 { token }
+
+Student -> API: GET /api/internships
+API --> Student: 200 [internship list]
+
+Student -> API: POST /api/applications { resume, docs }
+API --> Student: 201 { applicationId }
+API -> Supervisor: notifyAcademicReview(applicationId)
+Supervisor -> API: POST /api/applications/{id}/academic-approve
+API --> Student: notify status update
+API -> Mentor: notifyIndustryReview(applicationId)
+Mentor -> API: POST /api/applications/{id}/accept
+API --> Student: notify final status
+
+@enduml

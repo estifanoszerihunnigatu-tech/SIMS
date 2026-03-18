@@ -1,0 +1,84 @@
+========================================
+ADMIN REASON FIELD - ADDED
+========================================
+
+WHAT WAS ADDED:
+===============
+Admin can now provide a reason/comment when managing applications.
+
+NEW FEATURES:
+=============
+1. Admin Comment Field
+   - Text area in the manage modal
+   - Admin can explain their decision
+   - Visible to student, supervisor, and mentor
+
+2. Required for Rejection
+   - If admin rejects, reason is REQUIRED
+   - System will alert if no reason provided
+   - Ensures transparency
+
+3. Optional for Accept/Review
+   - Admin can add comment when accepting
+   - Admin can add comment when marking under review
+   - Not required but recommended
+
+WHERE TO USE:
+=============
+1. Go to: Admin Portal → Applications
+2. Click "Manage" button on any application
+3. See new "Admin Comment / Reason" field
+4. Type your reason/comment
+5. Click Accept/Reject/Under Review
+
+WHAT GETS SAVED:
+================
+- Admin comment saved in database
+- Stored in applications table (admin_comments column)
+- Can be viewed later by:
+  - Student (in their application details)
+  - Supervisor (when reviewing)
+  - Mentor (when reviewing)
+  - Admin (when viewing applications)
+
+EXAMPLE REASONS:
+================
+For Rejection:
+- "Student GPA below minimum requirement (2.5)"
+- "Company not approved by university"
+- "Student already has active internship"
+- "Internship does not meet curriculum requirements"
+- "Student violated academic policy"
+
+For Acceptance:
+- "Approved by admin for exceptional circumstances"
+- "Fast-tracked due to urgent company need"
+- "Override approved by department head"
+
+For Under Review:
+- "Waiting for additional documentation"
+- "Checking with department head"
+- "Verifying company credentials"
+
+BENEFITS:
+=========
+✅ Transparency - Everyone knows why decision was made
+✅ Accountability - Admin decisions are documented
+✅ Feedback - Students learn what to improve
+✅ Record Keeping - University has documentation
+✅ Professional - Shows respect to all parties
+
+DATABASE CHANGES:
+=================
+Added column: admin_comments (text, nullable)
+Table: applications
+Migration: 2026_02_15_000001_add_admin_comments_to_applications.php
+
+NO DAMAGE:
+==========
+✅ Existing data not affected
+✅ Column is nullable (optional)
+✅ System works with or without comments
+✅ All existing applications still work
+
+========================================

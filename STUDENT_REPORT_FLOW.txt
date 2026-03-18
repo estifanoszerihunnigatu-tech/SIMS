@@ -1,0 +1,110 @@
+========================================
+WHERE STUDENT REPORTS GO - COMPLETE FLOW
+========================================
+
+WHEN STUDENT SUBMITS A REPORT:
+==============================
+
+STEP 1: STUDENT SUBMITS
+------------------------
+Student (keeb balcha):
+1. Goes to: Reports → Submit New Report
+2. Selects internship from dropdown
+3. Selects report type (Weekly/Final)
+4. Writes content
+5. Clicks "Submit Report"
+
+STEP 2: REPORT IS SAVED
+------------------------
+✅ Report saved in database (reports table)
+✅ Linked to student's application
+✅ Linked to internship
+
+STEP 3: NOTIFICATIONS SENT
+---------------------------
+🔔 SUPERVISOR gets notification:
+   "keeb balcha submitted a weekly report for Full Stack Developer Intern"
+
+🔔 MENTOR gets notification:
+   "keeb balcha submitted a weekly report for Full Stack Developer Intern"
+
+
+WHERE TO VIEW REPORTS:
+======================
+
+1. STUDENT (keeb balcha):
+   -------------------------
+   Path: Student Portal → Reports
+   - Click "Reports" in menu
+   - See list of all submitted reports
+   - Can view own reports
+
+2. SUPERVISOR (University):
+   -------------------------
+   Path: Supervisor Portal → Students → [Student Name] → View Reports
+   
+   Steps:
+   a) Login as supervisor
+   b) Click "Students" in menu
+   c) Find "keeb balcha" in list
+   d) Click on student name
+   e) Click "View Reports" button
+   f) See all reports from that student
+
+3. MENTOR (Gelano Tesfaye - Company):
+   ------------------------------------
+   Path: Mentor Portal → Applications → [Application] → View Reports
+   
+   Steps:
+   a) Login as mentor (gelanotesfaye@gmail.com)
+   b) Click "Applications" in menu
+   c) Find "keeb balcha" application
+   d) Click on application
+   e) Click "View Reports" button
+   f) See all reports from that intern
+
+4. ADMIN:
+   --------
+   Path: Admin Portal → Reports
+   - Can see all reports in system
+   - Can filter by student/internship
+
+
+REPORT CONTAINS:
+================
+- Internship title
+- Company name
+- Report type (Weekly/Final)
+- Content (what student wrote)
+- Attachments (if any)
+- Submission date
+- Grade (if supervisor/mentor added)
+
+
+EXAMPLE FLOW:
+=============
+
+1. keeb balcha submits weekly report
+   ↓
+2. Report saved in database
+   ↓
+3. Notifications sent to:
+   - Supervisor (all supervisors)
+   - Mentor (Gelano Tesfaye)
+   ↓
+4. Supervisor can view in: Students → keeb balcha → View Reports
+   ↓
+5. Mentor can view in: Applications → keeb balcha → View Reports
+   ↓
+6. They can read report and add grade/feedback
+
+
+CURRENT STATUS:
+===============
+✅ Student: keeb balcha (keebiibaalchaa@gmail.com)
+✅ Internship: Full Stack Developer Intern
+✅ Company: Tech Solutions Inc
+✅ Mentor: Gelano Tesfaye (gelanotesfaye@gmail.com)
+✅ Status: Accepted (can submit reports)
+
+========================================

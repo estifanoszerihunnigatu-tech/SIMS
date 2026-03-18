@@ -1,0 +1,55 @@
+========================================
+ANALYTICS PAGE FIX - INSTRUCTIONS
+========================================
+
+PROBLEM:
+The analytics page was showing all zeros because the frontend was expecting different field names than what the backend was returning.
+
+WHAT WAS FIXED:
+1. Updated frontend/pages/admin/analytics.js to correctly parse the backend response
+2. Backend returns data in this structure:
+   - totals: { users, internships, applications, evaluations }
+   - users_by_role: array with role counts
+   - applications_by_status: array with status counts
+   - internships_by_status: array with status counts
+   - recent_activity: recent users, applications, internships
+
+3. Frontend now correctly extracts and displays:
+   - Total Users: 17
+   - Students: 14
+   - Supervisors: 1
+   - Mentors: 1
+   - Total Internships: 8
+   - Active Internships: 8
+   - Total Applications: 8
+   - Pending: 1
+   - Accepted: 3
+   - Rejected: 4
+   - Total Evaluations: 2
+
+HOW TO SEE THE FIX:
+1. Open your browser
+2. Go to http://localhost:3000
+3. Login as admin (estifanoszerihunnigatu@gmail.com / admin123)
+4. Click on "Analytics" in the admin menu
+5. Press Ctrl+Shift+R (hard refresh) to clear browser cache
+6. The page should now show correct numbers
+
+IF STILL SHOWING ZEROS:
+1. Close the frontend terminal window
+2. Run: cd frontend
+3. Run: npm run dev
+4. Wait for it to start
+5. Go to http://localhost:3000 again
+6. Login and check analytics page
+
+VERIFICATION:
+The backend is working correctly. Test confirmed:
+- Users: 17
+- Internships: 8
+- Applications: 8
+- Evaluations: 2
+
+All data is in MySQL database (sims_db) and working properly.
+
+========================================

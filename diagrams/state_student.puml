@@ -1,0 +1,13 @@
+@startuml
+[*] --> Unregistered
+Unregistered --> Registered : register
+Registered --> ProfileCompleted : complete profile
+ProfileCompleted --> ApplicationSubmitted : submit application
+ApplicationSubmitted --> UnderReview : system routes to reviewers
+UnderReview --> Accepted : approved by academic & industry
+UnderReview --> Rejected : rejected
+Accepted --> InternshipActive : internship starts
+InternshipActive --> EvaluationPending : internship ends
+EvaluationPending --> Certified : evaluated & certified
+
+@enduml

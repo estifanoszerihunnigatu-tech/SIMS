@@ -1,0 +1,60 @@
+========================================
+UNNECESSARY FILES - SAFE TO DELETE
+========================================
+
+These files are temporary documentation and test files.
+They can be safely deleted without damaging your project.
+
+ROOT DIRECTORY FILES TO DELETE:
+================================
+✓ ADMIN_MANAGE_PENDING_APPLICATIONS.txt - Temporary fix documentation
+✓ ADMIN_REASON_FIELD_ADDED.txt - Temporary fix documentation
+✓ ANALYTICS_FIX_INSTRUCTIONS.txt - Temporary fix documentation
+✓ APPLICATION_STATUS_FIXED.txt - Temporary fix documentation
+✓ BACKEND_FOLDER_DELETED.txt - Temporary action log
+✓ FIX_INTERNSHIP_DROPDOWN.txt - Temporary fix documentation
+✓ REPORTS_FIXED.txt - Temporary fix documentation
+✓ SERVERS_RESTARTED.txt - Temporary action log
+✓ STUDENT_REPORT_FLOW.txt - Temporary documentation
+✓ test_analytics_api.html - Test file
+✓ HOW_TO_REGISTER_AND_APPLY_COMPLETE_GUIDE.md - Old guide
+✓ HOW_TO_REGISTER_AND_APPLY_INTERNSHIP.md - Old guide
+✓ PREVENT_PROJECT_DAMAGE.md - Old warning
+
+BACKEND TEST FILES TO DELETE:
+==============================
+✓ sims-backend/check_application_statuses.php - Test script
+✓ sims-backend/check_asterdagne_mysql.php - Test script
+✓ sims-backend/check_keeb_applications.php - Test script
+✓ sims-backend/check_user_asterdagne.php - Test script
+✓ sims-backend/find_user_asterdagne.php - Test script
+✓ sims-backend/test_analytics_endpoint.php - Test script
+✓ sims-backend/test_analytics.php - Test script
+✓ sims-backend/test_reports.php - Test script
+✓ sims-backend/test_student_api.php - Test script
+✓ sims-backend/.env.backup_sqlite - Old backup
+✓ sims-backend/openapi_backup.yaml - Backup file
+✓ sims-backend/postman_collection_backup.json - Backup file
+
+FILES TO KEEP (IMPORTANT):
+==========================
+✅ .gitignore - Git configuration
+✅ README.md - Project documentation
+✅ COMPLETE_SYSTEM_GUIDE.md - System documentation
+✅ DASHBOARD_DETAILED_EXPLANATION.md - Dashboard guide
+✅ GITHUB_DEPLOYMENT_GUIDE.md - Deployment guide
+✅ DEPLOY_TO_GITHUB.bat - Deployment helper
+✅ start_servers.bat - Server startup
+✅ check_servers.bat - Server check
+✅ RESTART_FRONTEND.bat - Frontend restart
+✅ ADMIN_CREDENTIALS.txt - Admin login info
+✅ sims-backend/.env - Configuration (KEEP!)
+✅ sims-backend/.env.example - Template
+✅ frontend/ - All frontend code
+✅ sims-backend/app/ - All backend code
+✅ diagrams/ - System diagrams
+
+TOTAL FILES TO DELETE: 25 files
+DISK SPACE SAVED: ~500 KB
+
+========================================

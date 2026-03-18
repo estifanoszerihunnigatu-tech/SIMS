@@ -1,0 +1,97 @@
+========================================
+ADMIN: MANAGING PENDING APPLICATIONS
+========================================
+
+WHAT IS A PENDING APPLICATION?
+===============================
+A pending application is when a student has applied for an internship but:
+- Supervisor has NOT approved yet
+- Mentor has NOT approved yet
+- Status is "submitted" or "under review"
+
+CURRENT PENDING APPLICATION:
+============================
+Student: Game Reta
+Internship: computers
+Company: computer company
+Status: submitted (pending)
+Applied: 2/10/2026
+
+NORMAL WORKFLOW (How It Should Work):
+======================================
+1. Student applies for internship
+   ↓
+2. Supervisor reviews and approves/rejects
+   ↓
+3. Mentor reviews and approves/rejects
+   ↓
+4. If BOTH approve → Status becomes "accepted"
+   If EITHER rejects → Status becomes "rejected"
+
+WHAT ADMIN CAN DO:
+==================
+
+OPTION 1: LET THE PROCESS WORK (RECOMMENDED)
+---------------------------------------------
+- Wait for supervisor to review
+- Wait for mentor to review
+- This is the normal workflow
+- Admin doesn't need to do anything
+
+OPTION 2: ADMIN CAN MANUALLY MANAGE
+------------------------------------
+Admin has the power to override and change status directly.
+
+HOW TO MANAGE AS ADMIN:
+1. Go to: Admin Portal → Applications
+2. Click "Pending" tab to see pending applications
+3. Find the application (Game Reta - computers)
+4. Click "Manage" button
+5. Choose action:
+   - ✓ Accept - Approve the application directly
+   - ✗ Reject - Reject the application
+   - 📋 Under Review - Mark as under review
+
+WHEN SHOULD ADMIN INTERVENE?
+=============================
+✅ Supervisor/Mentor is not responding
+✅ Emergency approval needed
+✅ Application stuck in system
+✅ Need to override decision
+
+❌ Don't intervene if:
+- Process is working normally
+- Supervisor/Mentor are reviewing
+- No urgent reason
+
+WHAT HAPPENS AFTER ADMIN APPROVES?
+===================================
+If admin clicks "Accept":
+- Status changes to "accepted"
+- Student can start internship
+- Student can submit reports
+- Supervisor and Mentor can evaluate student
+
+If admin clicks "Reject":
+- Status changes to "rejected"
+- Student cannot proceed with this internship
+- Student can apply to other internships
+
+CURRENT SITUATION:
+==================
+Game Reta applied on 2/10/2026 for "computers" internship.
+
+RECOMMENDATION:
+1. Check if supervisor has reviewed it
+   - Login as supervisor
+   - Check Applications page
+
+2. Check if mentor has reviewed it
+   - Login as mentor (gelanotesfaye@gmail.com)
+   - Check Applications page
+
+3. If they haven't reviewed after several days:
+   - Admin can approve/reject directly
+   - Or remind supervisor/mentor to review
+
+========================================

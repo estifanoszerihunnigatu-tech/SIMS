@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+actor Student
+actor UniversitySupervisor as Supervisor
+actor CompanyMentor as Mentor
+actor Admin
+
+rectangle "SIMS" {
+  Student -- (Browse Internships)
+  Student -- (Apply for Internship)
+  Student -- (Submit Reports)
+
+  Mentor -- (Post Internship)
+  Mentor -- (Review Applications)
+  Mentor -- (Evaluate Intern)
+
+  Supervisor -- (Academic Review)
+  Supervisor -- (Evaluate Student)
+
+  Admin -- (Manage Users)
+  Admin -- (Generate Reports)
+}
+
+@enduml

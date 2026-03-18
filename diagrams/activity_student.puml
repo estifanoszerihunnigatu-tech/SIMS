@@ -1,0 +1,16 @@
+@startuml
+start
+:Open Homepage;
+:Navigate to Internships;
+:Open Application Form;
+:Fill Details & Upload Documents;
+if (Validation OK?) then (yes)
+  :Submit Application;
+  :Show Success Message;
+else (no)
+  :Show Error Messages;
+  back to Fill Details & Upload Documents
+endif
+stop
+
+@enduml

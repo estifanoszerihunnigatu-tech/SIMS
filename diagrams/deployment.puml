@@ -1,0 +1,23 @@
+@startuml
+node "Client Device" as Client {
+  component Browser
+}
+node "Web Server" as Web {
+  component Nginx
+}
+node "App Server" as App {
+  component "Laravel PHP" as Laravel
+}
+node "Database Server" as DB {
+  component MySQL
+}
+node "Storage" as S3 {
+  component "S3 / File Storage"
+}
+
+Client --> Web : HTTPS
+Web --> Laravel : FastCGI / HTTP
+Laravel --> MySQL : SQL
+Laravel --> S3 : API
+
+@enduml

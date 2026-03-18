@@ -1,0 +1,53 @@
+# Ignore sensitive files
+.env
+*.env
+ADMIN_CREDENTIALS.txt
+
+# Ignore node_modules
+node_modules/
+frontend/node_modules/
+
+# Ignore vendor
+sims-backend/vendor/
+
+# Ignore database
+*.sqlite
+*.sqlite-journal
+sims-backend/database/database.sqlite*
+sims-backend/database/BACKUP_BEFORE_MYSQL_*
+
+# Ignore logs
+*.log
+sims-backend/storage/logs/
+
+# Ignore cache
+sims-backend/bootstrap/cache/*
+!sims-backend/bootstrap/cache/.gitignore
+sims-backend/storage/framework/cache/*
+!sims-backend/storage/framework/cache/.gitignore
+sims-backend/storage/framework/sessions/*
+!sims-backend/storage/framework/sessions/.gitignore
+sims-backend/storage/framework/views/*
+!sims-backend/storage/framework/views/.gitignore
+
+# Ignore build files
+frontend/.next/
+frontend/out/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore test files
+*test*.php
+*test*.html
+check_*.php
+find_*.php
+migrate_*.php
+reassign_*.php
+delete_*.php
+
+# Ignore documentation that contains sensitive info
+*CREDENTIALS*.txt
+*PASSWORD*.txt

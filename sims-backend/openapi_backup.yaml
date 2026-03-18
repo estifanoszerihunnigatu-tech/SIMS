@@ -1,0 +1,63 @@
+openapi: 3.0.0
+info:
+  title: SIMS API
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000
+paths:
+  /api/auth/register:
+    post:
+      summary: Register user
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string }
+                email: { type: string }
+                password: { type: string }
+      responses:
+        '201': { description: Created }
+  /api/auth/login:
+    post:
+      summary: Login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email: { type: string }
+                password: { type: string }
+      responses:
+        '200': { description: OK }
+  /api/internships:
+    get:
+      summary: List internships
+      responses:
+        '200': { description: OK }
+    post:
+      summary: Create internship (mentor/admin)
+      responses:
+        '201': { description: Created }
+  /api/internships/{id}:
+    get:
+      summary: Get internship
+      parameters:
+        - in: path
+          name: id
+          schema: { type: integer }
+      responses:
+        '200': { description: OK }
+  /api/applications:
+    post:
+      summary: Submit application (student)
+      responses:
+        '201': { description: Created }
+    get:
+      summary: List applications (user-specific)
+      responses:
+        '200': { description: OK }

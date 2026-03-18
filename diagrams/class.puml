@@ -1,0 +1,52 @@
+@startuml
+class User {
+  - id: int
+  - name: string
+  - email: string
+  - password: string
+  - role: string
+  + login()
+  + logout()
+}
+
+class Student {
+  - studentID: string
+  - gpa: float
+  + applyForInternship()
+  + submitReport()
+}
+
+class UniversitySupervisor
+class CompanyMentor
+class Admin
+
+class Internship {
+  - id: int
+  - title: string
+  - description: text
+  - requirements: text
+}
+
+class Application {
+  - id: int
+  - status: string
+  - resume_url: string
+  + submit()
+}
+
+class Evaluation {
+  - id: int
+  - score: int
+  - comments: text
+}
+
+User <|-- Student
+User <|-- UniversitySupervisor
+User <|-- CompanyMentor
+User <|-- Admin
+
+Internship "1" o-- "*" Application
+Student "1" -- "*" Application
+Application "1" -- "0..1" Evaluation
+
+@enduml
